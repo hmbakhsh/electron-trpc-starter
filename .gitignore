@@ -1,0 +1,16 @@
+node_modules
+out
+release
+dist
+.vite-inspect
+.tanstack
+*.tsbuildinfo
+
+src/renderer/src/routeTree.gen.ts
+
+.DS_Store
+*.log
+
+.env
+.env.local
+.env.*.local
